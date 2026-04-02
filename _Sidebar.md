@@ -14,7 +14,7 @@
 
 ---
 
-> **📋 [010200 · Reports](010200-ABAP-Programming-Reports)**
+> **🗂️ [010200 · Reports](010200-ABAP-Programming-Reports)**
 >
 > &nbsp;&nbsp;&nbsp;&nbsp;📄 [010201 · Basic Programming](010201-Basic-Programming-Concepts)
 >
