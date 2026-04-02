@@ -10,7 +10,8 @@ ABAP Core [010000]
     ├── System Variables [010203]
     ├── String Operations [010204]
     ├── String Comparison [010205]
-    └── ... [0102XX]
+    ├── Internal Table & Work Area Basics [010206]
+    └── Internal Table Operations [010207]
 ```
 
 | Code | Page | Description |
