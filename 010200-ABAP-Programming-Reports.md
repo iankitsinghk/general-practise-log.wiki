@@ -9,6 +9,6 @@
 | `010203` | [System Variables](010203-System-Variables) | SY-SUBRC, SY-INDEX, SY-TABIX, SY-DATUM, SY-UNAME, SY-UZEIT, SY-UCOMM |
 | `010204` | [String Operations](010204-String-Operations) | CONCATENATE, SPLIT, CONDENSE, STRLEN, FIND, TRANSLATE, SHIFT, Substring |
 | `010205` | [String Comparison](010205-String-Comparison) | CO, CN, CA, NA, CS, NS, CP, NP operators and SY-FDPOS |
-
+| `010206` | [Internal Table & Work Area Basics](010206-Internal-Table-&-Work-Area-Basics) | Internal Table & Work Area Basics and Declaration |
 ---
 🏠 [Home](Home) · ⬆️ [010000 – ABAP Core](010000-ABAP-Core)
